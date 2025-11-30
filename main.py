@@ -14,7 +14,7 @@ load_dotenv()
 
 STORY_POINT_FIELD_ID = "customfield_10021"
 BOARD_ID = os.getenv("BOARD_ID")
-JIRA_SERVER = "https://r3-cev.atlassian.net"
+JIRA_SERVER = os.getenv("JIRA_SERVER")
 JIRA_USER = os.getenv("JIRA_USER")
 JIRA_TOKEN = os.getenv("JIRA_TOKEN")
 

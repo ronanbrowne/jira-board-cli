@@ -49,31 +49,34 @@ Once the installation and configuration are complete, simply run the script from
 python main.py
 ```
 
-The script will output the summary of the currently active sprint directly to your console.
+The script will output a rich, color-coded summary of the currently active sprint directly to your console.
 
 ### Example Output
 
 ```
-Active Sprint: Sprint Name (ID: 123)
-------------------------------
-WARNING: Unmapped Status found: 'QA' on issue PROJ-456
-------------------------------
---- SPRINT VELOCITY SUMMARY ---
-Total Committed Points:   50.0
-Done Points:              20.0
-Remaining Points:         30.0
--------------------------------
-Total Story Points:       50.0
-In Progress Points:       15.0
-To Do Points:             15.0
-------------------------------
-Total Issues:             25
-Issues In Progress:       8
-Issues To Do:             10
-Issues Done:              6
-Issues Unmapped:          1 (Check 'WARNING' logs above)
+ Sprint: Your Sprint Name
+
+ 📅 Start: 2025-11-20 | End: 2025-12-04
+ ⏳ Days Remaining: 4 | Elapsed: 10
+
+                   Status Breakdown
+┏━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┓
+┃ Category    ┃ Issues ┃ Points ┃
+┡━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━┩
+│ Done        │      6 │   20.0 │
+│ In Progress │      8 │   15.0 │
+│ To Do       │     10 │   15.0 │
+├─────────────┼────────┼────────┤
+│ TOTAL       │     24 │   50.0 │
+└─────────────┴────────┴────────┘
+
+Sprint Velocity Summary
+Total Committed:  50.0
+Done Points:      20.0
+Remaining Points: 30.0
 ```
 
 ## Dependencies
 
 -   `jira`
+-   `rich`
